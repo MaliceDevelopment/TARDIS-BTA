@@ -1,4 +1,4 @@
-package malicedev.tardis.sonicscrewdriver;
+package malicedev.tardis.item.sonicscrewdriver;
 
 import net.minecraft.client.render.item.model.ItemModelStandard;
 import net.minecraft.core.item.Item;
